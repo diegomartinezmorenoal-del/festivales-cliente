@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>Cliente festivales</title>
+<style>body{font-family:sans-serif;margin:2em}td,th{border:1px solid #ccc;padding:4px 8px}table{border-collapse:collapse}</style>
+<nav><a href="/festivales/">Festivales</a> | <a href="/festivales/mejorado/">Mejorado</a> | <a href="/artistas/">Artistas</a> | <a href="/patrocinadores/">Patrocinadores</a> | <a href="/entradas/">Entradas (JWT)</a></nav>
+{% if error %}<p>Error: {{ error }}</p>{% endif %}
+{% block contenido %}<h1>Cliente de la API</h1>{% endblock %}
